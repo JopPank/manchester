@@ -51,13 +51,35 @@ def esc(s):
 
 
 def render(sections, lang):
+    groups = {
+        'fr': {
+            'COCKTAILS & SPRITZ': ('COCKTAILS', 'SPRITZ'),
+            'BIÈRES': ('BIÈRES EN FÛT / BEERS ON TAP', 'BIÈRES ET CANETTES', 'SEAUX'),
+            'VINS & SANGRIA': ('VINS ROUGES', 'VINS BLANCS', 'SANGRIA'),
+        },
+        'en': {
+            'COCKTAILS & SPRITZ': ('COCKTAILS', 'SPRITZ'),
+            'BEER': ('DRAFT BEERS', 'BOTTLES & CANS', 'buckets'),
+            'WINE & SANGRIA': ('red wine', 'WHITE WINE', 'SANGRIA (1L)'),
+        },
+    }
+    group_for = {
+        title: group for group, titles in groups[lang].items() for title in titles
+    }
     out = []
+    current_group = None
     for i, sec in enumerate(sections):
         if not sec['items']:
             continue
-        open_attr = ' open' if i == 0 else ''
-        out.append(f'      <details class="menu-acc"{open_attr}>')
-        out.append(f'        <summary>{esc(sec["title"])}<span class="acc-icon" aria-hidden="true"></span></summary>')
+        group = group_for.get(sec['title'])
+        if group is None or group != current_group:
+            if current_group is not None:
+                out.append('      </details>')
+            open_attr = ' open' if i == 0 else ''
+            out.append(f'      <details class="menu-acc"{open_attr}>')
+            out.append(f'        <summary>{esc(group or sec["title"])}<span class="acc-icon" aria-hidden="true"></span></summary>')
+        if group is not None:
+            out.append(f'        <h3 class="menu-acc-heading">{esc(sec["title"])}</h3>')
         out.append('        <ul class="menu-acc-items">')
         for name, price, desc in sec['items']:
             out.append('          <li>')
@@ -67,6 +89,10 @@ def render(sections, lang):
                 out.append(f'            <p class="mi-desc">{esc(desc)}</p>')
             out.append('          </li>')
         out.append('        </ul>')
+        if group is None:
+            out.append('      </details>')
+        current_group = group
+    if current_group is not None:
         out.append('      </details>')
     return '\n'.join(out)
 

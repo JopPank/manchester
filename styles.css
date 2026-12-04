@@ -220,6 +220,13 @@ img { max-width: 100%; display: block; }
 .acc-icon::before { width: 16px; height: 2px; }
 .acc-icon::after { width: 2px; height: 16px; }
 .menu-acc[open] .acc-icon::after { transform: rotate(90deg); }
+.menu-acc-heading {
+  color: var(--gold-bright);
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  padding: 0.5rem 1.4rem;
+  text-transform: uppercase;
+}
 .menu-acc-items { list-style: none; padding: 0.25rem 1.4rem 1.2rem; }
 .menu-acc-items li { margin-bottom: 0.85rem; }
 .mi-head { display: flex; align-items: baseline; gap: 0.5rem; }
