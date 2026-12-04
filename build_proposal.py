@@ -88,7 +88,7 @@ def contact_block(doc):
     r = p.add_run(' · Jopism Solutions Numériques\n')
     r.font.size = Pt(9)
     r.font.color.rgb = SLATE
-    r = p.add_run('Courriel : info@jopism.com   |   Web : digital.jopism.com   |   Démo : manchester.jopism.com\n')
+    r = p.add_run('Courriel : jop@jopism.com   |   Web : digital.jopism.com   |   Démo : manchester.jopism.com\n')
     r.font.size = Pt(8.5)
     r.font.bold = True
     r.font.color.rgb = GOLD
@@ -372,7 +372,7 @@ tx(s, 0.9, 2.2, 11.5, 0.5, 'PROPOSITION DE REFONTE WEB', 16, PGOLD, bold=True)
 tx(s, 0.9, 2.7, 11.5, 1.6, 'Bistro-Pub Manchester', 60, PCREAM, bold=True)
 tx(s, 0.9, 4.2, 11.5, 0.6, 'Un pub sportif proposant une cuisine gourmande — enfin visible en ligne.', 20, PCREAM_DIM)
 tx(s, 0.9, 5.6, 11.5, 0.5, 'Démonstration en direct :  ' + DEMO_URL, 18, PGOLD, bold=True)
-tx(s, 0.9, 6.7, 11.5, 0.4, 'Jonathan Pankratz · Jopism Solutions Numériques · info@jopism.com', 12, PCREAM_DIM)
+tx(s, 0.9, 6.7, 11.5, 0.4, 'Jonathan Pankratz · Jopism Solutions Numériques · jop@jopism.com', 12, PCREAM_DIM)
 
 # Slide 2 — Constats
 bullet_slide('Le site actuel ne raconte pas votre histoire',
@@ -447,7 +447,7 @@ for i, e in enumerate(ETAPES):
     r2.font.size = PPt(18)
     r2.font.color.rgb = PCREAM_DIM
 tx(s, 0.7, 5.9, 12, 0.5, 'Jonathan Pankratz · Jopism Solutions Numériques', 18, PCREAM, bold=True)
-tx(s, 0.7, 6.4, 12, 0.5, 'info@jopism.com  ·  digital.jopism.com  ·  Démo : ' + DEMO_URL, 15, PGOLD)
+tx(s, 0.7, 6.4, 12, 0.5, 'jop@jopism.com  ·  digital.jopism.com  ·  Démo : ' + DEMO_URL, 15, PGOLD)
 
 prs.save('Presentation-Manchester.pptx')
 print('OK Presentation-Manchester.pptx')
