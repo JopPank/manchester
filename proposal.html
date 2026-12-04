@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposition de refonte — Bistro-Pub Manchester</title>
+<style>
+  :root { --green: #1e3a28; --green-deep: #15291d; --gold: #b48a3c; --slate: #334155; --dark: #0f172a; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; color: var(--slate); background: #f1f5f9; line-height: 1.55; }
+  .page { max-width: 820px; margin: 0 auto; background: #fff; padding: 48px 56px; }
+  .print-bar { position: sticky; top: 0; background: var(--green-deep); padding: 10px; text-align: center; z-index: 10; }
+  .print-bar button {
+    background: var(--gold); color: #fff; border: none; font-size: 15px; font-weight: 600;
+    padding: 10px 26px; border-radius: 6px; cursor: pointer;
+  }
+  .kicker { color: var(--gold); font-weight: 700; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; }
+  h1 { color: var(--dark); font-size: 28px; margin: 2px 0 2px; }
+  .sub { font-size: 13px; color: var(--slate); }
+  .sub a { color: var(--gold); font-weight: 600; text-decoration: none; }
+  .intro { font-style: italic; margin: 16px 0; padding: 12px 16px; background: #f8f5ee; border-left: 4px solid var(--gold); font-size: 14px; }
+  h2 { color: var(--green); font-size: 17px; margin: 22px 0 8px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; font-size: 13.5px; }
+  li strong { color: var(--dark); }
+  table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+  th, td { border: 1px solid #cbd5e1; padding: 6px 9px; font-size: 12.5px; text-align: left; }
+  th { background: var(--green); color: #fff; }
+  td.demo { color: var(--green); font-weight: 700; }
+  td.feat { font-weight: 700; color: var(--dark); }
+  .contact { margin-top: 28px; padding-top: 14px; border-top: 2px solid var(--gold); font-size: 13px; }
+  .contact .links { color: var(--gold); font-weight: 700; }
+  @media print {
+    .print-bar { display: none; }
+    body { background: #fff; }
+    .page { padding: 0; max-width: none; }
+  }
+</style>
+</head>
+<body>
+<div class="print-bar"><button onclick="window.print()">🖨️ Imprimer / Sauvegarder en PDF</button></div>
+<div class="page">
+  <p class="kicker">Proposition de refonte web</p>
+  <h1>Bistro-Pub Manchester</h1>
+  <p class="sub">474 Québec Rte 105, Chelsea (Québec) · Démonstration en ligne : <a href="https://manchester.jopism.com">manchester.jopism.com</a></p>
+
+  <p class="intro">Le Manchester est le pub sportif de Chelsea — mais son site web ne le dit à personne.
+  Pendant ce temps, le voisin que votre histoire mentionne en souriant, le Pub Chelsea, offre réservations en ligne,
+  commandes à emporter, offres hebdomadaires et événements. Voici une proposition concrète, avec une démonstration
+  déjà en ligne, pour reprendre l’avantage.</p>
+
+  <h2>1. Constats sur le site actuel (bistropubmanchester.com)</h2>
+  <ul>
+    <li><strong>Le « pub sportif » est invisible</strong> — votre slogan est « un pub sportif proposant une cuisine gourmande », mais le site ne parle ni de matchs, ni d’écrans, ni d’événements.</li>
+    <li><strong>Aucun appel à l’action</strong> — pas de bouton réservation, pas d’appel en un clic, pas de carte Google. Les heures sont cachées sur la page Contact (et le mercredi n’y figure pas).</li>
+    <li><strong>Page d’accueil quasi vide</strong> — un seul paragraphe et 4 photos. Aucun plat vedette, aucun avis client, aucun fil Instagram.</li>
+    <li><strong>Cartes-cadeaux inachevées</strong> — page en français seulement, avec des adresses de démonstration Squarespace (« golden-mist-cup », « earth-sky-planter »...) visibles par les clients.</li>
+    <li><strong>Référencement négligé</strong> — descriptions de pages vides, favicon Squarespace par défaut, aucune donnée structurée pour Google Maps, images de 1 à 2 Mo qui ralentissent le mobile.</li>
+  </ul>
+
+  <h2>2. Ce que le voisin offre déjà en ligne (Pub Chelsea / Square Old Chelsea)</h2>
+  <ul>
+    <li><strong>Réservation en ligne</strong> — système Libro intégré, réservations en 2 clics.</li>
+    <li><strong>Commande à emporter</strong> — bouton « Commandez pour emporter » dès l’arrivée sur la page.</li>
+    <li><strong>Offres hebdomadaires</strong> — mardi vin rosé, mercredi nachos + bières, jeudi pichet de Spritz.</li>
+    <li><strong>Événements publiés</strong> — open mic, soirées jazz, party du jour de l’An — avec visuels.</li>
+    <li><strong>Photos professionnelles</strong> — galerie complète qui donne envie d’y être.</li>
+  </ul>
+
+  <h2>3. La démonstration — déjà en ligne : manchester.jopism.com</h2>
+  <p style="font-size:13.5px">Construite uniquement à partir du contenu réel de votre site : votre histoire, vos mots, vos plats, vos prix, vos photos.</p>
+  <ul>
+    <li><strong>Bilingue instantané</strong> — FR/EN en un clic, mémorisé pour chaque visiteur.</li>
+    <li><strong>Conversion dès l’accueil</strong> — heures en direct, appel en un clic, menu en avant, carte Google intégrée.</li>
+    <li><strong>Les incontournables</strong> — Smashdown Manch, burger Manchester, poutine Pogo Bacon, ailes « Widow Maker » — vrais plats, vrais prix.</li>
+    <li><strong>Bières d’ici</strong> — section dédiée aux fûts Chelsea &amp; Co, votre vrai différenciateur local.</li>
+    <li><strong>Soirs de match</strong> — section prête à recevoir votre programmation sportive et vos spéciaux de match.</li>
+    <li><strong>Référencement local</strong> — données structurées Google (Schema.org), descriptions soignées, images optimisées, favicon à votre logo.</li>
+  </ul>
+
+  <h2>4. Comparatif</h2>
+  <table>
+    <tr><th></th><th>Site actuel</th><th>Démonstration proposée</th><th>Pub Chelsea (voisin)</th></tr>
+    <tr><td class="feat">Réservation / appel en un clic</td><td>Absent</td><td class="demo">Inclus</td><td>Libro en ligne</td></tr>
+    <tr><td class="feat">Heures visibles dès l’accueil</td><td>Non (page Contact)</td><td class="demo">Oui, avec état « ouvert »</td><td>Oui</td></tr>
+    <tr><td class="feat">Section sports / événements</td><td>Absente</td><td class="demo">Incluse</td><td>Événements publiés</td></tr>
+    <tr><td class="feat">Bilingue FR/EN</td><td>Oui (2 sites parallèles)</td><td class="demo">Oui (instantané, 1 page)</td><td>Non (FR surtout)</td></tr>
+    <tr><td class="feat">Menu en ligne</td><td>Oui (texte)</td><td class="demo">Plats vedettes + menu complet</td><td>Oui</td></tr>
+    <tr><td class="feat">Cartes-cadeaux</td><td>FR seulement, liens de démo</td><td class="demo">Mises en avant, bilingues</td><td>Non</td></tr>
+    <tr><td class="feat">Référencement local (Schema, meta)</td><td>Vide / par défaut</td><td class="demo">Inclus</td><td>Partiel</td></tr>
+    <tr><td class="feat">Coût mensuel de la plateforme</td><td>Abonnement Squarespace</td><td class="demo">0 $ / mois</td><td>—</td></tr>
+  </table>
+
+  <h2>5. Ce que ça coûte</h2>
+  <ul>
+    <li><strong>Conception &amp; migration : 0 $</strong> — site complet livré, offert pour soutenir un commerce apprécié de la communauté de Chelsea.</li>
+    <li><strong>Hébergement moderne : 0 $ / mois</strong> — haute performance, aucune mensualité récurrente.</li>
+    <li><strong>Mises à jour gratuites 6 mois</strong> — menus, heures, événements — sans aucun engagement.</li>
+    <li><strong>Seul frais conservé</strong> — le renouvellement de votre nom de domaine (~15 $ à 25 $ / an).</li>
+    <li><strong>Votre abonnement Squarespace</strong> — avec la boutique de cartes-cadeaux, vous payez probablement 400 $ et plus par année (à valider sur votre facture). Nous choisirons ensemble comment continuer à offrir les cartes-cadeaux avant toute annulation.</li>
+  </ul>
+
+  <h2>6. Prochaines étapes</h2>
+  <ul>
+    <li><strong>Étape 1</strong> — présentation de 10 minutes de la démonstration, sur place ou par vidéo.</li>
+    <li><strong>Étape 2</strong> — confirmer les heures du mercredi et la programmation sportive à afficher.</li>
+    <li><strong>Étape 3</strong> — rassembler vos photos (ou planifier une courte séance photo plats &amp; ambiance).</li>
+    <li><strong>Étape 4</strong> — mise en ligne sur votre domaine, transition sans interruption.</li>
+  </ul>
+
+  <div class="contact">
+    <strong>Jonathan Pankratz</strong> · Jopism Solutions Numériques<br>
+    <span class="links">Courriel : info@jopism.com &nbsp;|&nbsp; Web : digital.jopism.com &nbsp;|&nbsp; Démo : manchester.jopism.com</span><br>
+    <strong>Offre sans engagement :</strong> disponible pour une courte présentation de 10 minutes (sur place au pub à Chelsea
+    ou par appel vidéo) pour vous montrer la démonstration en direct sur votre téléphone et répondre à vos questions.
+  </div>
+</div>
+</body>
+</html>
