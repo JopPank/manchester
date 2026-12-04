@@ -21,8 +21,10 @@ Site de démonstration pour la proposition de refonte du site du **Bistro-Pub Ma
 
 ## Publication
 
-Hébergé sur GitHub Pages. Le fichier `CNAME` pointe vers `manchester.jopism.com`
-(enregistrement DNS CNAME `manchester` → `joppank.github.io` chez le registraire).
+- **Démo** : hébergée sur GitHub Pages ; le fichier `CNAME` pointe vers `manchester.jopism.com`
+  (enregistrement DNS CNAME `manchester` → `joppank.github.io`).
+- **Production** : le site final sera hébergé sur les comptes du client (domaine et hébergement
+  au nom du Bistro-Pub Manchester, payés par le client) — configuration et gestion par Jopism.
 
 ## Notes
 

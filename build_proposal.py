@@ -138,14 +138,15 @@ COMPARATIF = [
     ('Menu en ligne', 'Oui (texte)', 'Plats vedettes + menu complet', 'Oui'),
     ('Cartes-cadeaux', 'FR seulement, liens de démo', 'Mises en avant, bilingues', 'Non'),
     ('Référencement local (Schema, meta)', 'Vide / par défaut', 'Inclus', 'Partiel'),
-    ('Coût mensuel de la plateforme', 'Abonnement Squarespace', '0 $ / mois', '—'),
+    ('Coût mensuel de la plateforme', 'Abonnement Squarespace', 'Frais minimes, comptes à votre nom', '—'),
 ]
 
 OFFRE = [
     ('Conception & migration : 0 $', 'Site complet livré, offert pour soutenir un commerce apprécié de la communauté de Chelsea.'),
-    ('Hébergement moderne : 0 $ / mois', 'Haute performance, aucune mensualité récurrente.'),
+    ('Vos comptes, votre propriété', 'Le domaine et l’hébergement restent au nom du Manchester — vous en gardez le contrôle '
+     'et payez vos frais directement (hébergement moderne à coût minime, domaine que vous payez déjà).'),
+    ('Configuration et gestion incluses', 'Je mets tout en place et m’occupe de la technique pour vous.'),
     ('Mises à jour gratuites 6 mois', 'Menus, heures, événements — sans aucun engagement.'),
-    ('Seul frais conservé', 'Le renouvellement de votre nom de domaine (~15 $ à 25 $ / an).'),
     ('Votre abonnement Squarespace', 'Avec la boutique de cartes-cadeaux, vous payez probablement 400 $ et plus par année '
      '(à valider sur votre facture). Nous choisirons ensemble comment continuer à offrir les cartes-cadeaux avant toute annulation.'),
 ]
@@ -264,9 +265,9 @@ cols = [
     ]),
     ('L’OFFRE', [
         'Conception & migration : 0 $',
-        'Hébergement : 0 $ / mois',
+        'Domaine et hébergement à votre nom — vous en restez propriétaire',
+        'Configuration et gestion incluses',
         'Mises à jour gratuites 6 mois, sans engagement',
-        'Seul frais : domaine (~15–25 $ / an)',
         'Économie possible : abonnement Squarespace (~400 $+/an, à valider)',
     ]),
 ]
